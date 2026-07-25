@@ -1,0 +1,17 @@
+filename = 'createful_plaques-2.0.zip'
+name = 'Createful Plaques'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4', '1.20.5', '1.20.6', '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Createful Plaques 2.0'
+
+[download]
+hash = '834acae80c5fd7badcb47bf5ddcb6bfa3f444f2a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7382120
+project-id = 920589

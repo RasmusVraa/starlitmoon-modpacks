@@ -1,0 +1,7 @@
+type = last_world
+
+last_world {
+  is_server = true
+  world = fe80::f310:5ed0:93df:f1be:25565
+}
+

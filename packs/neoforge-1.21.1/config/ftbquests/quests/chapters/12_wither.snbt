@@ -1,0 +1,293 @@
+{
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_min_width: 220
+	default_quest_shape: "square"
+	filename: "12_wither"
+	group: ""
+	icon: {
+		id: "endrem:wither_eye"
+	}
+	id: "7A5EF7C873FD8E96"
+	images: [
+		{
+			height: 20.0d
+			image: "create:entity/blueprint_large"
+			rotation: 0.0d
+			width: 20.0d
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			alpha: 100
+			color: 0
+			height: 20.0d
+			image: "create:entity/blueprint_large"
+			order: -1
+			rotation: 0.0d
+			width: 20.0d
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			height: 10.0d
+			image: "cataclysm:item/witherite_ingot"
+			order: 2
+			rotation: -21.0d
+			width: 10.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 10.0d
+			image: "cataclysm:item/witherite_ingot"
+			order: 1
+			rotation: -21.0d
+			width: 10.0d
+			x: 0.2722764203177306d
+			y: -4.8564729822779285d
+		}
+		{
+			height: 10.0d
+			image: "create:textures/particle/soul_sprite_start_15.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 7.0d
+			y: -9.5d
+		}
+		{
+			height: 8.0d
+			image: "minecraft:item/nether_star"
+			order: 2
+			rotation: 35.0d
+			width: 8.0d
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			alpha: 150
+			color: 131329
+			height: 8.0d
+			image: "minecraft:item/nether_star"
+			order: 1
+			rotation: 35.0d
+			width: 8.0d
+			x: 9.044345554589967d
+			y: 5.1016921878092205d
+		}
+		{
+			height: 5.0d
+			image: "minecraft:textures/painting/wither.png"
+			order: 2
+			rotation: -24.0d
+			width: 5.0d
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 5.0d
+			image: "minecraft:textures/painting/wither.png"
+			order: 1
+			rotation: -24.0d
+			width: 5.0d
+			x: 0.6469960999212034d
+			y: 5.183045729017024d
+		}
+	]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4BAB8DC00A37071F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:soul_sand"
+			}
+			id: "37EFE884D5047F07"
+			rewards: [{
+				count: 8
+				id: "5FDB1EDD7249FB4E"
+				item: {
+					count: 1
+					id: "quark:soul_bead"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				count: 4L
+				id: "44B7D968C2130C40"
+				item: { count: 1, id: "minecraft:soul_sand" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37EFE884D5047F07"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "148A6C23D130CAB4"
+			rewards: [{
+				count: 12
+				id: "512C3481366B6F59"
+				item: {
+					count: 1
+					id: "minecraft:wither_rose"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				count: 3L
+				id: "1E841AEF2C56E08B"
+				item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["148A6C23D130CAB4"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "3F6AF94648BBF968"
+			rewards: [{
+				id: "6878109D89BB728C"
+				item: {
+					count: 1
+					id: "minecraft:nether_star"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [
+				{
+					id: "7763FB26CA59BF4E"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					id: "62843AE1954EF003"
+					item: { count: 1, id: "endrem:wither_eye" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 3.96d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F6AF94648BBF968"]
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "300D5AAF26B09465"
+			rewards: [{
+				id: "0344D49D85BD2598"
+				item: {
+					count: 1
+					id: "minecraft:beacon"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "35AD8A3760DED55E"
+				item: { count: 1, id: "minecraft:beacon" }
+				type: "item"
+			}]
+			x: 7.5600000000000005d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C40DFB49EA42C2F"]
+			icon: {
+				id: "cataclysm:witherite_ingot"
+			}
+			id: "32F358DB033C4BE5"
+			rewards: [{
+				count: 4
+				id: "20118BCF5808A6D1"
+				item: {
+					count: 1
+					id: "cataclysm:witherite_ingot"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "7916B178DD577F62"
+				item: { count: 1, id: "cataclysm:witherite_ingot" }
+				type: "item"
+			}]
+			x: 5.76d
+			y: -1.8d
+		}
+		{
+			dependencies: ["3F6AF94648BBF968"]
+			id: "0C40DFB49EA42C2F"
+			size: 0.72d
+			tasks: [{
+				id: "340390D785831D6D"
+				item: { count: 1, id: "cataclysm:mech_eye" }
+				type: "item"
+			}]
+			x: 3.96d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"32F358DB033C4BE5"
+				"3F6AF94648BBF968"
+			]
+			id: "34DD146EF15D035F"
+			shape: "gear"
+			size: 1.05d
+			tasks: [{
+				id: "77BD2A0824D73663"
+				item: { count: 1, id: "endrem:undead_eye" }
+				type: "item"
+			}]
+			x: 5.76d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F6AF94648BBF968"]
+			id: "4DC81EA70C5BB3BC"
+			size: 0.72d
+			tasks: [{
+				id: "3E35F7718F154527"
+				item: { count: 1, id: "cataclysm:storm_eye" }
+				type: "item"
+			}]
+			x: 3.96d
+			y: 1.8d
+		}
+		{
+			dependencies: ["4DC81EA70C5BB3BC"]
+			id: "053CA9658CA80200"
+			shape: "gear"
+			size: 0.72d
+			tasks: [{
+				id: "438AD72C0C69F737"
+				item: { count: 1, id: "endrem:evil_eye" }
+				type: "item"
+			}]
+			x: 5.76d
+			y: 1.8d
+		}
+	]
+}

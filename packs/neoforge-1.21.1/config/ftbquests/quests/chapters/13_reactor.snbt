@@ -1,0 +1,1130 @@
+{
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_min_width: 220
+	default_quest_shape: "square"
+	filename: "13_reactor"
+	group: ""
+	icon: {
+		id: "endrem:cryptic_eye"
+	}
+	id: "4442999B3571D1AF"
+	images: [
+		{
+			height: 25.0d
+			image: "create:entity/blueprint_large"
+			rotation: 0.0d
+			width: 25.0d
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			alpha: 100
+			color: 0
+			height: 25.0d
+			image: "create:entity/blueprint_large"
+			order: -1
+			rotation: 0.0d
+			width: 25.0d
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			height: 10.0d
+			image: "createnuclear:item/uranium_rod"
+			order: 2
+			rotation: -15.0d
+			width: 10.0d
+			x: 11.5d
+			y: 5.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 10.0d
+			image: "createnuclear:item/uranium_rod"
+			order: 1
+			rotation: -15.0d
+			width: 10.0d
+			x: 11.75d
+			y: 5.75d
+		}
+		{
+			height: 10.0d
+			image: "kubejs:item/quartz_mechanism"
+			order: 2
+			rotation: 21.0d
+			width: 10.0d
+			x: 11.0d
+			y: -6.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 10.0d
+			image: "kubejs:item/quartz_mechanism"
+			order: 1
+			rotation: 21.0d
+			width: 10.0d
+			x: 11.36151127155565d
+			y: -6.169898018287007d
+		}
+		{
+			height: 10.0d
+			image: "create_sa:item/fan_component"
+			order: 2
+			rotation: -14.0d
+			width: 10.0d
+			x: 0.5d
+			y: 8.0d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 10.0d
+			image: "create_sa:item/fan_component"
+			order: 1
+			rotation: -14.0d
+			width: 10.0d
+			x: 0.6472255572699055d
+			y: 8.258673410284388d
+		}
+	]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			hide_dependency_lines: true
+			icon: {
+				id: "createnuclear:reactor_casing"
+			}
+			id: "6439E060268CFC26"
+			rewards: [{
+				count: 5
+				id: "05C2AE0812152593"
+				item: {
+					count: 1
+					id: "createnuclear:raw_uranium_block"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [
+				{
+					count: 129L
+					id: "4497678AB0C7C8C3"
+					item: { count: 1, id: "createnuclear:reactor_casing" }
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "688AAB925BD69FBB"
+					item: { count: 1, id: "createnuclear:reactor_frame" }
+					type: "item"
+				}
+			]
+			x: 0.72d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6439E060268CFC26"]
+			icon: {
+				id: "createnuclear:reactor_core"
+			}
+			id: "32D33F4FB9ECE5DD"
+			rewards: [{
+				count: 16
+				id: "40A8300923A1EC43"
+				item: {
+					count: 1
+					id: "createnuclear:graphene"
+				}
+				random_bonus: 32
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [
+				{
+					count: 5L
+					id: "4B2FD0D3FA311956"
+					item: { count: 1, id: "createnuclear:reactor_core" }
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "599D003C6976A755"
+					item: { count: 1, id: "createnuclear:reactor_cooler" }
+					type: "item"
+				}
+			]
+			x: 2.52d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32D33F4FB9ECE5DD"]
+			icon: {
+				id: "createnuclear:reactor_input"
+			}
+			id: "7E87525DD0B46D6D"
+			rewards: [{
+				count: 6
+				id: "084035208C7E01B3"
+				item: {
+					count: 1
+					id: "createnuclear:graphite_rod"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [
+				{
+					id: "14AE845586E76964"
+					item: { count: 1, id: "createnuclear:reactor_input" }
+					type: "item"
+				}
+				{
+					id: "48B6008658D6C867"
+					item: { count: 1, id: "createnuclear:reactor_output" }
+					type: "item"
+				}
+			]
+			x: 4.32d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E87525DD0B46D6D"]
+			icon: {
+				id: "createnuclear:reactor_controller"
+			}
+			id: "1FDD59715B5DB47D"
+			rewards: [{
+				count: 12
+				id: "76DC83FFE591F7E0"
+				item: {
+					count: 1
+					id: "createnuclear:raw_uranium"
+				}
+				random_bonus: 32
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "390C8EBDF7344F31"
+				item: { count: 1, id: "createnuclear:reactor_controller" }
+				type: "item"
+			}]
+			x: 6.12d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FDD59715B5DB47D"]
+			icon: {
+				components: {
+					"createnuclear:reactor_blue_print_data": {
+						countGraphiteRod: 12
+						countUraniumRod: 16
+						graphiteTime: 3600
+						pattern: [
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 0
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 1
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 2
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 3
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 4
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 5
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 6
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 7
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 8
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 9
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 10
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 11
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 12
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 13
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 14
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 15
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 16
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 17
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 18
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 19
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 20
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 21
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 22
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 23
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 24
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 25
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 26
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 27
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 28
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 29
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 30
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 31
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 32
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 33
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 34
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 35
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 36
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 37
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 38
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 39
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 40
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 41
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 42
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 43
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 44
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 45
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 46
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 47
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 48
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 49
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 50
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 51
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 52
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 53
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 54
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 55
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 56
+							}
+						]
+						patternAll: [
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 0
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 1
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 2
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 3
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 4
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 5
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 6
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 7
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 8
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 9
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 10
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 11
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 12
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 13
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 14
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 15
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 16
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 17
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 18
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 19
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 20
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 21
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 22
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 23
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 24
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 25
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 26
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 27
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 28
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 29
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 30
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 31
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 32
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 33
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 34
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 35
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 36
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 37
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 38
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 39
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 40
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 41
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 42
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 43
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 44
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 45
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 46
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 47
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:uranium_rod"
+								}
+								slot: 48
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 49
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 50
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 51
+							}
+							{
+								Stack: {
+									count: 1
+									id: "createnuclear:graphite_rod"
+								}
+								slot: 52
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 53
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 54
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 55
+							}
+							{
+								Stack: {
+									count: 1
+									id: "minecraft:glass_pane"
+								}
+								slot: 56
+							}
+						]
+						uraniumTime: 3600
+					}
+				}
+				id: "createnuclear:reactor_blueprint_item"
+			}
+			id: "7B90F6E4AA9E7A55"
+			rewards: [{
+				count: 8
+				id: "008061CF294BE5A7"
+				item: {
+					count: 1
+					id: "createnuclear:uranium_rod"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "6DA00BDC19EDB5B1"
+				item: { components: { "createnuclear:reactor_blue_print_data": { countGraphiteRod: 12, countUraniumRod: 16, graphiteTime: 3600, pattern: [ { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 0 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 1 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 2 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 3 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 4 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 5 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 6 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 7 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 8 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 9 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 10 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 11 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 12 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 13 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 14 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 15 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 16 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 17 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 18 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 19 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 20 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 21 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 22 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 23 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 24 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 25 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 26 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 27 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 28 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 29 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 30 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 31 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 32 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 33 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 34 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 35 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 36 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 37 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 38 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 39 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 40 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 41 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 42 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 43 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 44 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 45 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 46 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 47 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 48 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 49 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 50 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 51 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 52 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 53 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 54 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 55 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 56 } ], patternAll: [ { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 0 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 1 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 2 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 3 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 4 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 5 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 6 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 7 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 8 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 9 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 10 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 11 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 12 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 13 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 14 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 15 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 16 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 17 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 18 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 19 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 20 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 21 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 22 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 23 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 24 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 25 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 26 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 27 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 28 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 29 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 30 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 31 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 32 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 33 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 34 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 35 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 36 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 37 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 38 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 39 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 40 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 41 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 42 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 43 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 44 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 45 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 46 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 47 }, { Stack: { count: 1, id: "createnuclear:uranium_rod" }, slot: 48 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 49 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 50 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 51 }, { Stack: { count: 1, id: "createnuclear:graphite_rod" }, slot: 52 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 53 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 54 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 55 }, { Stack: { count: 1, id: "minecraft:glass_pane" }, slot: 56 } ], uraniumTime: 3600 } }, count: 1, id: "createnuclear:reactor_blueprint_item" }
+				type: "item"
+			}]
+			x: 7.92d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B90F6E4AA9E7A55"]
+			icon: {
+				id: "endrem:cryptic_eye"
+			}
+			id: "57DAA9EC209675F8"
+			rewards: [{
+				count: 10
+				id: "6DECA6DE108BE12E"
+				item: {
+					count: 1
+					id: "createnuclear:raw_uranium_block"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 0.72d
+			tasks: [{
+				id: "7B09968E35BFABDF"
+				item: { count: 1, id: "endrem:cryptic_eye" }
+				type: "item"
+			}]
+			x: 10.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FDD59715B5DB47D"]
+			icon: {
+				id: "createnuclear:white_anti_radiation_helmet"
+			}
+			id: "57A1FF67C9673CCC"
+			rewards: [{
+				id: "0498DDA41738FCE4"
+				item: {
+					components: {
+						"minecraft:potion_contents": {
+							potion: "createnuclear:potion_of_radiation_2"
+						}
+					}
+					count: 1
+					id: "minecraft:splash_potion"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [
+				{
+					id: "6032242A3DFC543F"
+					item: { count: 1, id: "createnuclear:white_anti_radiation_helmet" }
+					type: "item"
+				}
+				{
+					id: "5CB9E391414FED69"
+					item: { count: 1, id: "createnuclear:white_anti_radiation_chestplate" }
+					type: "item"
+				}
+				{
+					id: "423732D0FEF87DF2"
+					item: { count: 1, id: "createnuclear:white_anti_radiation_leggings" }
+					type: "item"
+				}
+				{
+					id: "6F0FE4D6158D61AF"
+					item: { count: 1, id: "createnuclear:anti_radiation_boots" }
+					type: "item"
+				}
+			]
+			x: 6.12d
+			y: -1.8d
+		}
+	]
+}

@@ -1,0 +1,17 @@
+filename = 'Create FTB Quests 1.0.zip'
+name = 'FTB Quests Create'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.20.1', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Create FTB Quests 1.0'
+
+[download]
+hash = '1a543c1e7650730eb0ff64df5b53e007d8443fbc'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7913337
+project-id = 1511504

@@ -1,0 +1,589 @@
+{
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_min_width: 220
+	default_quest_shape: "square"
+	filename: "09_uranium"
+	group: ""
+	icon: {
+		id: "createnuclear:raw_uranium"
+	}
+	id: "3A2533F21766DAC9"
+	images: [
+		{
+			height: 30.0d
+			image: "create:entity/blueprint_large"
+			rotation: 0.0d
+			width: 30.0d
+			x: 13.5d
+			y: 4.5d
+		}
+		{
+			alpha: 100
+			color: 0
+			height: 30.0d
+			image: "create:entity/blueprint_large"
+			order: -1
+			rotation: 0.0d
+			width: 30.0d
+			x: 14.0d
+			y: 5.0d
+		}
+		{
+			height: 10.0d
+			image: "create:textures/gui/clipboard.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 24.5d
+			y: 0.0d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 10.0d
+			image: "create:textures/gui/clipboard.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 24.618132356691547d
+			y: 0.09222898998933715d
+		}
+		{
+			height: 10.0d
+			image: "createnuclear:item/uranium_powder"
+			order: 2
+			rotation: 0.0d
+			width: 10.0d
+			x: 4.0d
+			y: -8.5d
+		}
+		{
+			alpha: 150
+			color: 131586
+			height: 10.0d
+			image: "createnuclear:item/uranium_powder"
+			order: 1
+			rotation: 0.0d
+			width: 10.0d
+			x: 4.192849621639979d
+			y: -8.307704964157786d
+		}
+		{
+			height: 13.0d
+			image: "createnuclear:item/lead_ingot"
+			order: 2
+			rotation: -41.0d
+			width: 13.0d
+			x: 17.5d
+			y: -7.0d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 13.0d
+			image: "createnuclear:item/lead_ingot"
+			order: 1
+			rotation: -41.0d
+			width: 13.0d
+			x: 17.642440827287906d
+			y: -6.892917129589897d
+		}
+		{
+			height: 12.0d
+			image: "createnuclear:item/steel_ingot"
+			order: 2
+			rotation: -21.0d
+			width: 12.0d
+			x: 17.0d
+			y: 5.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 12.0d
+			image: "createnuclear:item/steel_ingot"
+			order: 1
+			rotation: -21.0d
+			width: 12.0d
+			x: 17.064456814458445d
+			y: 5.5696518256338905d
+		}
+		{
+			height: 12.0d
+			image: "createnuclear:item/graphite_rod"
+			order: 2
+			rotation: 36.0d
+			width: 12.0d
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 12.0d
+			image: "createnuclear:item/graphite_rod"
+			order: 1
+			rotation: 36.0d
+			width: 12.0d
+			x: 4.156447245126124d
+			y: 6.644557592057019d
+		}
+	]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4BAB8DC00A37071F"]
+			icon: {
+				id: "createnuclear:raw_uranium"
+			}
+			id: "5C0DFA69B0A55AF2"
+			rewards: [{
+				count: 4
+				id: "15721EED8852E7BB"
+				item: {
+					count: 1
+					id: "create:crushed_raw_uranium"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "35B8582B963B5AB7"
+				item: { count: 1, id: "createnuclear:raw_uranium" }
+				type: "item"
+			}]
+			x: 2.52d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C0DFA69B0A55AF2"]
+			icon: {
+				id: "createnuclear:uranium_powder"
+			}
+			id: "71A1595988024AFD"
+			rewards: [{
+				id: "5339EEE46661FF1D"
+				item: {
+					components: {
+						"minecraft:potion_contents": {
+							potion: "createnuclear:potion_of_radiation_1"
+						}
+					}
+					count: 1
+					id: "minecraft:splash_potion"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "5AD9B9C19B6AFF50"
+				item: { count: 1, id: "createnuclear:uranium_powder" }
+				type: "item"
+			}]
+			x: 4.32d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71A1595988024AFD"]
+			icon: {
+				id: "createnuclear:uranium_bucket"
+			}
+			id: "21D21DF74BF44FEF"
+			rewards: [{
+				id: "3B3E76C0A0F87676"
+				item: {
+					count: 1
+					id: "createnuclear:chicken_irradiated_spawn_egg"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "5425C7E817C471BB"
+				item: { count: 1, id: "createnuclear:uranium_bucket" }
+				type: "item"
+			}]
+			x: 4.32d
+			y: -1.8d
+		}
+		{
+			dependencies: ["21D21DF74BF44FEF"]
+			icon: {
+				id: "createnuclear:yellowcake"
+			}
+			id: "1D0386B26FD371A4"
+			rewards: [{
+				count: 4
+				id: "0FDB5C1C64D5BCD9"
+				item: {
+					count: 1
+					id: "createnuclear:yellowcake"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "635296CA239B7FF8"
+				item: { count: 1, id: "createnuclear:yellowcake" }
+				type: "item"
+			}]
+			x: 6.12d
+			y: -1.8d
+		}
+		{
+			dependencies: ["66F7F55A5737EC4C"]
+			icon: {
+				id: "createnuclear:enriched_yellowcake"
+			}
+			id: "522F6F248B5850EB"
+			rewards: [{
+				id: "2A052269336B9832"
+				item: {
+					count: 1
+					id: "createnuclear:raw_uranium_block"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "2733765C693E696B"
+				item: { count: 1, id: "createnuclear:enriched_yellowcake" }
+				type: "item"
+			}]
+			x: 7.92d
+			y: -1.8d
+		}
+		{
+			dependencies: ["71A1595988024AFD"]
+			icon: {
+				id: "kubejs:graphite_sheet"
+			}
+			id: "5EE1FD2E840BA85E"
+			rewards: [{
+				count: 32
+				id: "619BE806829B4F31"
+				item: {
+					count: 1
+					id: "kubejs:graphite_sheet"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "32559A273E620239"
+				item: { count: 1, id: "kubejs:graphite_sheet" }
+				type: "item"
+			}]
+			x: 6.12d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"522F6F248B5850EB"
+				"5EE1FD2E840BA85E"
+			]
+			icon: {
+				id: "createnuclear:uranium_rod"
+			}
+			id: "19C997B552E13510"
+			rewards: [{
+				count: 6
+				id: "3CFB7A97D548CEA3"
+				item: {
+					count: 1
+					id: "createnuclear:enriched_yellowcake"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "3FFBE53625B6EA0A"
+				item: { count: 1, id: "createnuclear:uranium_rod" }
+				type: "item"
+			}]
+			x: 7.92d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5EE1FD2E840BA85E"]
+			icon: {
+				id: "createnuclear:graphite_rod"
+			}
+			id: "4A3C3520D08886FE"
+			rewards: [{
+				count: 3
+				id: "70ACD0FAFC9490F0"
+				item: {
+					count: 1
+					id: "createnuclear:graphite_rod"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "4AD316B0D3D1EF76"
+				item: { count: 1, id: "createnuclear:graphite_rod" }
+				type: "item"
+			}]
+			x: 6.12d
+			y: 1.8d
+		}
+		{
+			dependencies: ["19C997B552E13510"]
+			icon: {
+				id: "endrem:black_eye"
+			}
+			id: "770E7323F67238A3"
+			rewards: [{
+				id: "058B71CF36B65198"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			size: 1.05d
+			tasks: [{
+				id: "17EAD3CCD2AF7D4F"
+				item: { count: 1, id: "endrem:black_eye" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C0DFA69B0A55AF2"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "createnuclear:raw_uranium"
+			}
+			id: "291A43B37979C34D"
+			rewards: [{
+				count: 64
+				id: "4363FACBA2D7682F"
+				item: {
+					count: 1
+					id: "minecraft:tnt"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "26923651B07DAC11"
+				item: { count: 1, id: "createnuclear:raw_uranium" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 22.4d
+			y: -1.75d
+		}
+		{
+			dependencies: ["71A1595988024AFD"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "createnuclear:uranium_powder"
+			}
+			id: "38CD3D17F5CA2C0E"
+			rewards: [{
+				id: "33DE5755D8FC56DD"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Level: 2
+						}
+					}
+					count: 1
+					id: "tacz:ammo_box"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "388D86B39B7FD1C4"
+				item: { count: 1, id: "createnuclear:uranium_powder" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 23.8d
+			y: -1.75d
+		}
+		{
+			dependencies: ["1D0386B26FD371A4"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "createnuclear:yellowcake"
+			}
+			id: "2622457A5AFEB07E"
+			rewards: [{
+				count: 3
+				id: "1EA2A4A795F5BDE9"
+				item: {
+					count: 1
+					id: "minecraft:netherite_block"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "31AB1E0E68C08523"
+				item: { count: 1, id: "createnuclear:yellowcake" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 25.2d
+			y: -1.75d
+		}
+		{
+			dependencies: ["19C997B552E13510"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "createnuclear:uranium_rod"
+			}
+			id: "4E4E91CF8F8D5967"
+			rewards: [{
+				count: 10
+				id: "59CB1AA25FDFAD0D"
+				item: {
+					count: 1
+					id: "create:refined_radiance_casing"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "4D9C227AA7535A11"
+				item: { count: 1, id: "createnuclear:uranium_rod" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 22.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A3C3520D08886FE"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "createnuclear:graphite_rod"
+			}
+			id: "7EC1B1AB2B60AD0B"
+			rewards: [{
+				id: "0621F84934650B82"
+				item: {
+					components: {
+						"minecraft:stored_enchantments": {
+							levels: {
+								"combat_roll:acrobat": 5
+							}
+						}
+					}
+					count: 1
+					id: "minecraft:enchanted_book"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "780FDE98A3DAFEA3"
+				item: { count: 1, id: "createnuclear:graphite_rod" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 23.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D0386B26FD371A4"]
+			id: "376101A22D9BFB85"
+			rewards: [{
+				count: 16
+				id: "2F3677568FEB59DC"
+				item: {
+					components: {
+						"minecraft:fireworks": {
+							flight_duration: 3b
+						}
+					}
+					count: 1
+					id: "minecraft:firework_rocket"
+				}
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "7CC4BAF9A6591C3B"
+				item: { count: 1, id: "createnuclear:enriched_soul_soil" }
+				type: "item"
+			}]
+			x: 6.12d
+			y: -3.6d
+		}
+		{
+			dependencies: ["376101A22D9BFB85"]
+			id: "66F7F55A5737EC4C"
+			rewards: [{
+				count: 4
+				id: "571B635902986C8E"
+				item: {
+					count: 1
+					id: "create_connected:empty_fan_catalyst"
+				}
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "270F36D540F7304D"
+				item: { count: 1, id: "create_connected:fan_enriched_catalyst" }
+				type: "item"
+			}]
+			x: 7.92d
+			y: -3.6d
+		}
+		{
+			dependencies: ["19C997B552E13510"]
+			id: "4C0A51B4B5FD7C1F"
+			rewards: [{
+				id: "5A89365513F56B59"
+				item: {
+					count: 1
+					id: "kubejs:induction_mechanism"
+				}
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "3E5ED5E459745124"
+				item: { count: 1, id: "kubejs:induction_mechanism" }
+				type: "item"
+			}]
+			x: 7.92d
+			y: 1.8d
+		}
+	]
+}

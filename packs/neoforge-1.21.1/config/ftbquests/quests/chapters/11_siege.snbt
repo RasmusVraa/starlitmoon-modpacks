@@ -1,0 +1,634 @@
+{
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_min_width: 220
+	default_quest_shape: "square"
+	filename: "11_siege"
+	group: ""
+	icon: {
+		id: "createimmersivetacz:gunbarrel"
+	}
+	id: "7E4F861345DC2D17"
+	images: [
+		{
+			height: 30.0d
+			image: "create:entity/blueprint_large"
+			rotation: 0.0d
+			width: 30.0d
+			x: 11.5d
+			y: 4.0d
+		}
+		{
+			alpha: 100
+			color: 0
+			height: 30.0d
+			image: "create:entity/blueprint_large"
+			order: -1
+			rotation: 0.0d
+			width: 30.0d
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			height: 10.0d
+			image: "protection_pixel:item/iron"
+			order: 2
+			rotation: 43.0d
+			width: 10.0d
+			x: 14.5d
+			y: -7.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 10.0d
+			image: "protection_pixel:item/iron"
+			order: 1
+			rotation: 43.0d
+			width: 10.0d
+			x: 14.748944251797859d
+			y: -7.302434021606686d
+		}
+		{
+			height: 14.0d
+			image: "protection_pixel:item/armorfix"
+			order: 2
+			rotation: 0.0d
+			width: 14.0d
+			x: 1.5d
+			y: 9.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 14.0d
+			image: "protection_pixel:item/armorfix"
+			order: 1
+			rotation: 0.0d
+			width: 14.0d
+			x: 1.8918013946549763d
+			y: 9.84042312125046d
+		}
+		{
+			height: 5.0d
+			image: "createbigcannons:item/machine_gun_round"
+			order: 2
+			rotation: -60.0d
+			width: 5.0d
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 5.0d
+			image: "createbigcannons:item/machine_gun_round"
+			order: 1
+			rotation: -60.0d
+			width: 5.0d
+			x: 0.10608710894075557d
+			y: -6.445291164463811d
+		}
+		{
+			height: 5.0d
+			image: "createbigcannons:item/machine_gun_round"
+			order: 2
+			rotation: -30.0d
+			width: 5.0d
+			x: 2.0d
+			y: -6.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 5.0d
+			image: "createbigcannons:item/machine_gun_round"
+			order: 1
+			rotation: -30.0d
+			width: 5.0d
+			x: 2.106087108940727d
+			y: -6.4452911644637965d
+		}
+		{
+			height: 5.0d
+			image: "createbigcannons:item/machine_gun_round"
+			order: 2
+			rotation: -45.0d
+			width: 5.0d
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 5.0d
+			image: "createbigcannons:item/machine_gun_round"
+			order: 1
+			rotation: -45.0d
+			width: 5.0d
+			x: 1.064977645406607d
+			y: -6.446379501687822d
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["00D983E058B7BCC6"]
+			icon: {
+				id: "kubejs:armour_resine"
+			}
+			id: "1113AA199F51C96A"
+			rewards: [{
+				count: 8
+				id: "7C53B9EBE2AEFD5D"
+				item: {
+					count: 1
+					id: "supplementaries:flax_seeds"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "2CD3CEC98D6CFE54"
+				item: { count: 1, id: "kubejs:armour_resine" }
+				type: "item"
+			}]
+			x: 2.16d
+			y: 1.8d
+		}
+		{
+			dependencies: [
+				"00DD225DB7A04FA1"
+				"1947810AB2CE6A36"
+				"5554E0D510AE90E8"
+			]
+			icon: {
+				id: "protection_pixel:brassarmorplate"
+			}
+			id: "7B39EAF350E617A6"
+			shape: "square"
+			size: 0.72d
+			tasks: [
+				{
+					id: "29C23D70F4D40536"
+					item: { count: 1, id: "protection_pixel:brassarmorplate" }
+					type: "item"
+				}
+				{
+					id: "59D5AD06A4B1D4AD"
+					item: { components: { "minecraft:custom_data": { armor: 2.0d, toughness: 1.0d, weight: 1.0d } }, count: 1, id: "protection_pixel:ironarmorplate" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "265417C176151D82"
+					item: { components: { "minecraft:custom_data": { armor: 6.0d, toughness: 2.0d, weight: 1.5d } }, count: 1, id: "protection_pixel:alloyarmorplate" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 5.76d
+			y: -1.8d
+		}
+		{
+			dependencies: ["2A0076FBD7B422D7"]
+			icon: {
+				id: "createimmersivetacz:primer"
+			}
+			id: "4CC46359E808A398"
+			rewards: [{
+				count: 4
+				id: "17D3567982D76D2F"
+				item: {
+					count: 1
+					id: "createimmersivetacz:primer"
+				}
+				random_bonus: 8
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "70C673328568F631"
+				item: { count: 1, id: "createimmersivetacz:primer" }
+				type: "item"
+			}]
+			x: 7.5600000000000005d
+			y: -3.6d
+		}
+		{
+			dependencies: ["7B39EAF350E617A6"]
+			icon: {
+				id: "createimmersivetacz:gunbarrel"
+			}
+			id: "2A0076FBD7B422D7"
+			rewards: [{
+				count: 3
+				id: "19CE821B5159DDB7"
+				item: {
+					count: 1
+					id: "minecraft:redstone_block"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [
+				{
+					id: "74BE39A07FCB5E4E"
+					item: { count: 1, id: "createimmersivetacz:gun_trigger" }
+					type: "item"
+				}
+				{
+					id: "51CD1405736D1059"
+					item: { count: 1, id: "createimmersivetacz:firing_mechanism" }
+					type: "item"
+				}
+				{
+					id: "3520F15DED1A19EE"
+					item: { count: 1, id: "createimmersivetacz:gunbarrel" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 7.5600000000000005d
+			y: -1.8d
+		}
+		{
+			dependencies: ["4CC46359E808A398"]
+			icon: {
+				id: "createimmersivetacz:twelve_gauge_shell"
+			}
+			id: "135A984F755D52F4"
+			rewards: [{
+				count: 4
+				id: "5DC5CB1A11CC63BC"
+				item: {
+					count: 1
+					id: "createimmersivetacz:twelve_gauge_shell"
+				}
+				random_bonus: 4
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "47C33B40B8044E33"
+				item: { count: 1, id: "createimmersivetacz:twelve_gauge_shell" }
+				type: "item"
+			}]
+			x: 9.360000000000001d
+			y: -3.6d
+		}
+		{
+			dependencies: ["135A984F755D52F4"]
+			icon: {
+				id: "createimmersivetacz:twelve_gauge_shell"
+			}
+			id: "18E64258ABA3E2C2"
+			rewards: [{
+				count: 4
+				id: "0E3CABFEAFB374E7"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							AmmoId: "tacz:12g"
+						}
+						"minecraft:max_stack_size": 36
+					}
+					count: 1
+					id: "tacz:ammo"
+				}
+				random_bonus: 12
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "480B3112A50C38ED"
+				item: { components: { "minecraft:custom_data": { AmmoId: "tacz:12g" }, "minecraft:max_stack_size": 36 }, count: 1, id: "tacz:ammo" }
+				type: "item"
+			}]
+			x: 9.360000000000001d
+			y: -1.8d
+		}
+		{
+			dependencies: ["18E64258ABA3E2C2"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						GunCurrentAmmoCount: 2
+						GunFireMode: "SEMI"
+						GunId: "create_armorer:shotgun_db_stone"
+						HasBulletInBarrel: 1b
+					}
+				}
+				id: "tacz:modern_kinetic_gun"
+			}
+			id: "1B86EC358F46598A"
+			rewards: [{
+				id: "13FED47B9FD6716C"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Level: 0
+						}
+					}
+					count: 1
+					id: "tacz:ammo_box"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "48F98DED73F4793C"
+				item: { components: { "minecraft:custom_data": { GunId: "create_armorer:shotgun_db_stone" } }, count: 1, id: "tacz:modern_kinetic_gun" }
+				type: "item"
+			}]
+			x: 11.16d
+			y: -1.8d
+		}
+		{
+			dependencies: ["3962A2A84DB33BAF"]
+			icon: {
+				id: "endrem:exotic_eye"
+			}
+			id: "79F2B4CFCC006AE2"
+			rewards: [{
+				id: "1ED400A82BCF61E6"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:gold_backpack"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.05d
+			tasks: [{
+				id: "0B1957723A33640D"
+				item: { count: 1, id: "endrem:exotic_eye" }
+				type: "item"
+			}]
+			x: 12.96d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61DBD99A55913585"]
+			id: "225D5A00832D86BF"
+			rewards: [{
+				count: 2
+				id: "4AFBBCF83D468B94"
+				item: {
+					count: 1
+					id: "createnuclear:coal_dust"
+				}
+				random_bonus: 6
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "428B7EAB7587FEA6"
+				item: { count: 1, id: "createnuclear:steel_ingot" }
+				type: "item"
+			}]
+			x: 0.36d
+			y: -1.8d
+		}
+		{
+			dependencies: ["1947810AB2CE6A36"]
+			hide_dependency_lines: false
+			icon: {
+				id: "protection_pixel:armorloadplatform"
+			}
+			id: "321DEE6CC2352EF4"
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "700B099771ABD0AD"
+				item: { count: 1, id: "protection_pixel:armorloadplatform" }
+				type: "item"
+			}]
+			x: 3.96d
+			y: -3.6d
+		}
+		{
+			dependencies: ["6557FE9B4A62EAFC"]
+			id: "1947810AB2CE6A36"
+			size: 0.72d
+			tasks: [{
+				id: "57AE99A7030FFB4F"
+				item: { count: 1, id: "kubejs:sync_mechanism" }
+				type: "item"
+			}]
+			x: 3.96d
+			y: -1.8d
+		}
+		{
+			dependencies: ["225D5A00832D86BF"]
+			id: "6557FE9B4A62EAFC"
+			rewards: [{
+				id: "2A9FAFE77702312E"
+				item: {
+					count: 1
+					id: "kubejs:metal_alloy"
+				}
+				random_bonus: 3
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "258783CA9F6EBE3B"
+				item: { count: 1, id: "kubejs:metal_alloy" }
+				type: "item"
+			}]
+			x: 2.16d
+			y: -1.8d
+		}
+		{
+			dependencies: ["6557FE9B4A62EAFC"]
+			id: "00D983E058B7BCC6"
+			rewards: [{
+				count: 4
+				id: "5DCBD5461067C32D"
+				item: {
+					count: 1
+					id: "createnuclear:steel_ingot"
+				}
+				random_bonus: 8
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "0EAFE47A59C45E62"
+				item: { count: 1, id: "kubejs:steel_mechanism" }
+				type: "item"
+			}]
+			x: 2.16d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1113AA199F51C96A"]
+			id: "0582873A143C2945"
+			rewards: [{
+				count: 32
+				id: "46525E8A47F7EA46"
+				item: {
+					count: 1
+					id: "createnuclear:raw_lead"
+				}
+				random_bonus: 16
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "5F08D7D8C17AF681"
+				item: { count: 1, id: "kubejs:sealed_mechanism" }
+				type: "item"
+			}]
+			x: 3.96d
+			y: 1.8d
+		}
+		{
+			dependencies: ["0582873A143C2945"]
+			id: "340DACFD3A1E3B84"
+			rewards: [{
+				id: "3EE5EB81916ABBBD"
+				item: {
+					count: 1
+					id: "create_sa:steam_engine"
+				}
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "77C87CE0950BD13F"
+				item: { count: 1, id: "create_sa:steam_engine" }
+				type: "item"
+			}]
+			x: 3.96d
+			y: 0.0d
+		}
+		{
+			dependencies: ["340DACFD3A1E3B84"]
+			icon: {
+				id: "protection_pixel:powerengine"
+			}
+			id: "5554E0D510AE90E8"
+			rewards: [{
+				id: "41C97C6A54817577"
+				item: {
+					count: 1
+					id: "protection_pixel:emptywatertank"
+				}
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [
+				{
+					id: "573CC62C1A0FCA30"
+					item: { count: 1, id: "protection_pixel:powerengine" }
+					type: "item"
+				}
+				{
+					id: "200A342CD7C5600C"
+					item: { count: 1, id: "protection_pixel:flarerod" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 5.76d
+			y: 0.0d
+		}
+		{
+			dependencies: ["340DACFD3A1E3B84"]
+			id: "00CEE2B1A177387D"
+			rewards: [{
+				id: "781314B472C10457"
+				item: {
+					count: 1
+					id: "create_sa:steam_engine"
+				}
+				random_bonus: 2
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "092C5CB0EE55FB8A"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: 3.96d
+			y: 3.6d
+		}
+		{
+			dependencies: ["321DEE6CC2352EF4"]
+			icon: {
+				id: "protection_pixel:chestplatelining"
+			}
+			id: "00DD225DB7A04FA1"
+			rewards: [{
+				id: "3284905B98C94356"
+				item: {
+					count: 1
+					id: "create_compressed:mechanism_block"
+				}
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [
+				{
+					id: "70323864BB2D15FE"
+					item: { count: 1, id: "protection_pixel:chestplatelining" }
+					type: "item"
+				}
+				{
+					id: "37F5D7E087A1B467"
+					item: { count: 1, id: "protection_pixel:leggingslining" }
+					type: "item"
+				}
+				{
+					id: "60E65EC5EC880AA6"
+					item: { count: 1, id: "protection_pixel:socks_boots" }
+					type: "item"
+				}
+			]
+			x: 5.76d
+			y: -3.6d
+		}
+		{
+			dependencies: ["00DD225DB7A04FA1"]
+			id: "66A44D8722CB418C"
+			rewards: [{
+				id: "2C383144CC5EFFD3"
+				item: {
+					count: 1
+					id: "protection_pixel:heatoverlockingmechanism"
+				}
+				type: "item"
+			}]
+			size: 0.72d
+			tasks: [{
+				id: "0E2F63CAE3C59A82"
+				item: { count: 1, id: "protection_pixel:heatoverlockingmechanism" }
+				type: "item"
+			}]
+			x: 5.76d
+			y: -5.4d
+		}
+		{
+			dependencies: ["1B86EC358F46598A"]
+			id: "3962A2A84DB33BAF"
+			size: 0.72d
+			tasks: [{
+				id: "1D9C99109BC0C1A7"
+				item: { count: 1, id: "cataclysm:monstrous_eye" }
+				type: "item"
+			}]
+			x: 12.96d
+			y: -1.8d
+		}
+	]
+}

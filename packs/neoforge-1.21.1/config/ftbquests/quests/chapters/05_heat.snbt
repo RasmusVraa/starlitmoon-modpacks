@@ -1,0 +1,550 @@
+{
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_min_width: 220
+	default_quest_shape: "square"
+	filename: "05_heat"
+	group: ""
+	icon: {
+		id: "create:blaze_burner"
+	}
+	id: "385408A873063D25"
+	images: [
+		{
+			height: 25.0d
+			image: "create:entity/blueprint_large"
+			rotation: 0.0d
+			width: 25.0d
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			alpha: 100
+			color: 0
+			height: 25.0d
+			image: "create:entity/blueprint_large"
+			order: -1
+			rotation: 0.0d
+			width: 25.0d
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			height: 10.0d
+			image: "minecraft:item/blaze_powder"
+			order: 2
+			rotation: -15.0d
+			width: 10.0d
+			x: 13.0d
+			y: -6.0d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 10.0d
+			image: "minecraft:item/blaze_powder"
+			order: 1
+			rotation: -15.0d
+			width: 10.0d
+			x: 13.249398599396244d
+			y: -5.757576276815129d
+		}
+		{
+			height: 10.0d
+			image: "create:textures/gui/clipboard.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 19.0d
+			y: 0.0d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 10.0d
+			image: "create:textures/gui/clipboard.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 19.159256351479748d
+			y: 0.22004107947661566d
+		}
+		{
+			height: 7.0d
+			image: "minecraft:item/gunpowder"
+			order: 2
+			rotation: -32.0d
+			width: 7.0d
+			x: -0.5d
+			y: 7.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 7.0d
+			image: "minecraft:item/gunpowder"
+			order: 1
+			rotation: -32.0d
+			width: 7.0d
+			x: -0.4168715901522262d
+			y: 7.709551400060171d
+		}
+		{
+			height: 10.0d
+			image: "minecraft:item/quartz"
+			order: 2
+			rotation: 16.0d
+			width: 10.0d
+			x: 11.0d
+			y: 6.5d
+		}
+		{
+			alpha: 150
+			color: 0
+			height: 10.0d
+			image: "minecraft:item/quartz"
+			order: 1
+			rotation: 16.0d
+			width: 10.0d
+			x: 11.298166359539039d
+			y: 6.9543501149242815d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"61DBD99A55913585"
+				"28FFA8D08AB14B46"
+			]
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "64FAFFD7C05DCDAD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10F2141EE50C94AA"
+				table_id: 3026418949592973321L
+				type: "random"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "4724F0EBB2CB4C7D"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
+			x: 3.6d
+			y: -1.8d
+		}
+		{
+			dependencies: ["64FAFFD7C05DCDAD"]
+			icon: {
+				id: "kubejs:paste"
+			}
+			id: "61E85EF3CB16A989"
+			rewards: [{
+				count: 4
+				id: "59F44CF2BE36BC40"
+				item: {
+					count: 1
+					id: "kubejs:paste"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "3211D2A9A8BF1F45"
+				item: { count: 1, id: "kubejs:paste" }
+				type: "item"
+			}]
+			x: 3.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40161FBACC81A80D"]
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "51A8D45D0E97DB5B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11933102C61A7EB3"
+				table_id: 3026418949592973321L
+				type: "random"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [
+				{
+					id: "440DB3412F6DE61B"
+					item: { count: 1, id: "minecraft:blaze_powder" }
+					type: "item"
+				}
+				{
+					id: "22D9F6EC367CC8DD"
+					item: { count: 1, id: "minecraft:blaze_rod" }
+					type: "item"
+				}
+			]
+			x: 1.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51A8D45D0E97DB5B"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "40321A5E191CB8BA"
+			rewards: [{
+				count: 2
+				id: "118DB98E6458B4AA"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "74336B45A2661691"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: 1.8d
+		}
+		{
+			dependencies: ["61E85EF3CB16A989"]
+			icon: {
+				id: "create_sa:heat_engine"
+			}
+			id: "55F71F35D59C80F7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BE1802304550784"
+				table_id: 3026418949592973321L
+				type: "random"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "2B3A16DD453F411B"
+				item: { count: 1, id: "create_sa:heat_engine" }
+				type: "item"
+			}]
+			x: 7.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55F71F35D59C80F7"]
+			icon: {
+				id: "endrem:nether_eye"
+			}
+			id: "6DB643FD1D464FDD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D40BBB3E1193DF8"
+				table_id: 3026418949592973319L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.05d
+			tasks: [{
+				id: "28E03107BC4CB5E1"
+				item: { count: 1, id: "endrem:nether_eye" }
+				type: "item"
+			}]
+			x: 9.450000000000001d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61DBD99A55913585"]
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "40161FBACC81A80D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "76B3675212654B4E"
+				table_id: 3026418949592973321L
+				type: "random"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [
+				{
+					id: "1FFB559335C6F342"
+					item: { count: 1, id: "minecraft:netherrack" }
+					type: "item"
+				}
+				{
+					id: "1FFB559335C6F301"
+					item: { count: 1, id: "minecraft:nether_brick" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40161FBACC81A80D"]
+			icon: {
+				id: "minecraft:quartz"
+			}
+			id: "6FC8D1BBA4E144F8"
+			rewards: [{
+				count: 3
+				id: "4F0834A24D6328EF"
+				item: {
+					count: 1
+					id: "minecraft:budding_amethyst"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "3F6C832A8A5A019C"
+				item: { count: 1, id: "minecraft:quartz" }
+				type: "item"
+			}]
+			x: 5.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61DBD99A55913585"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "20972F17140B6E7B"
+			rewards: [
+				{
+					count: 12
+					id: "5A5A3E6D3188EFA8"
+					item: {
+						count: 1
+						id: "minecraft:nether_wart_block"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7B1539DA75FD69D7"
+					item: {
+						count: 1
+						id: "quark:nether_wart_sack"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "74D3E1CC8E623C59"
+				item: { count: 1, id: "minecraft:netherrack" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 16.8d
+			y: -1.75d
+		}
+		{
+			dependencies: ["61DBD99A55913585"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:quartz"
+			}
+			id: "30813206B44849B2"
+			rewards: [
+				{
+					count: 5
+					id: "6D1CD432FF1786E6"
+					item: {
+						count: 1
+						id: "create_compressed:rose_quartz_crystal_block"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "38DE9235D66A8843"
+					item: {
+						count: 1
+						id: "create_compressed:rose_quartz_polished_block"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "12D5ADBBA53BD7DA"
+				item: { count: 1, id: "minecraft:quartz" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 18.2d
+			y: -1.75d
+		}
+		{
+			dependencies: ["61DBD99A55913585"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "21F06056FEB9FACA"
+			rewards: [
+				{
+					count: 3
+					id: "000611DE3548E0FD"
+					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "minecraft:long_fire_resistance"
+							}
+						}
+						count: 1
+						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "15747A5915C70535"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:fiery_charcoal"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "4A8EF6A79738D963"
+				item: { count: 1, id: "minecraft:blaze_powder" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 16.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61DBD99A55913585"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:magma_cream"
+			}
+			id: "662F9C217F44C1AA"
+			rewards: [
+				{
+					count: 64
+					id: "424DDE5D5A2E1BC8"
+					item: {
+						count: 1
+						id: "regions_unexplored:prismaglass"
+					}
+					type: "item"
+				}
+				{
+					id: "1E1415E8B2DFF2CE"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 192L
+				id: "1F2A096077DE19FE"
+				item: { count: 1, id: "minecraft:magma_cream" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 18.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61DBD99A55913585"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:glowstone_dust"
+			}
+			id: "7C5272937BB5E283"
+			rewards: [
+				{
+					count: 15
+					id: "7A3B6D6133F500BE"
+					item: {
+						count: 1
+						id: "minecraft:light"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "2872DACB49CBD1B5"
+					item: {
+						count: 1
+						id: "regions_unexplored:deepslate_prismoss"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "2A18C10E612AD002"
+				item: { count: 1, id: "minecraft:glowstone_dust" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 16.8d
+			y: 1.75d
+		}
+		{
+			dependencies: ["51A8D45D0E97DB5B"]
+			icon: {
+				id: "create:empty_blaze_burner"
+			}
+			id: "28FFA8D08AB14B46"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45A7498A12AD4684"
+				table_id: 7785838044794112877L
+				type: "random"
+			}]
+			shape: "square"
+			size: 0.72d
+			tasks: [{
+				id: "5ADFB4431A7D0C30"
+				item: { count: 1, id: "create:empty_blaze_burner" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: -1.8d
+		}
+	]
+}

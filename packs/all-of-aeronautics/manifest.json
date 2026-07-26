@@ -3,208 +3,8 @@
   "name": "All of Aeronautics",
   "loader": "neoforge",
   "mcVersion": "1.21.1",
-  "sha256": "280015c212b45e6c5c3b4b1ee22cf5115594899e52fa78b8e7d4b3a8fb8a7f8e",
+  "sha256": "690fd8b85798249115dcf03ee3d900ef5e21c7dc505ec82a60c74835f5016a0d",
   "files": [
-    {
-      "path": "/config/litematica/litematica_/320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260.json\"",
-      "sha256": "12174fd2e7b7105aa4aa98a486df7baa470fd770ff30a731cf314c4fd571701a",
-      "size": 95
-    },
-    {
-      "path": "/config/litematica/litematica_/320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260_dim_minecraft_overworld.json\"",
-      "sha256": "adcadb841e38244e0121845e5c11366cb7fca48d1e6518db75eb8369eb9cc582",
-      "size": 758
-    },
-    {
-      "path": "/config/litematica/litematica_/320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260_dim_minecraft_the_end.json\"",
-      "sha256": "adcadb841e38244e0121845e5c11366cb7fca48d1e6518db75eb8369eb9cc582",
-      "size": 758
-    },
-    {
-      "path": "/shaderpacks//342/200/236/302/253/320/277_/320/261/302/253/302/240/320/216/320/273/320/265_/320/217/320/211.zip\"",
-      "sha256": "88fc129a668c841d6199f89e253b26842547ccb5b1eba6f8ac1f26df22a1cad3",
-      "size": 131
-    },
-    {
-      "path": "/shaderpacks//342/200/236/302/253/320/277_/320/261/302/253/302/240/320/216/320/273/320/265_/320/217/320/211.zip.txt\"",
-      "sha256": "70765e897ebf93cc3939232f48bb40927d62770d20a049c8e08a42a250c95c13",
-      "size": 98
-    },
-    {
-      "path": "/xaero/minimap//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260 (1)/config.txt\"",
-      "sha256": "9775909bc39ad602dc8d28b4842a16e017d40c2f618a4133de244c3a00e4f322",
-      "size": 329
-    },
-    {
-      "path": "/xaero/minimap//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/config.txt\"",
-      "sha256": "9775909bc39ad602dc8d28b4842a16e017d40c2f618a4133de244c3a00e4f322",
-      "size": 329
-    },
-    {
-      "path": "/xaero/minimap//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/dim%0/waypoints.txt\"",
-      "sha256": "663972001ceb7568c1432d87778a2f23c4dacf455917563631ab2671035b1b8e",
-      "size": 106
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260 (1)/null/.lock\"",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size": 0
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260 (1)/null/dimension_config.txt\"",
-      "sha256": "772411a1df628d8a9eeecc45e134e1db8c4e3ccb801e69ccfe4e5e0f73b37b49",
-      "size": 51
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260 (1)/server_config.txt\"",
-      "sha256": "9b7573da8002c3afb71c0dd6c854f7951234e97773ba9622360d78df5360a6f1",
-      "size": 241
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/.lock\"",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size": 0
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/-1_-1.xwmc\"",
-      "sha256": "d7929abd22ddad669af02c38560de0aac8aadf2847e8cb462f5df92fbe3895bf",
-      "size": 82495
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/-1_-2.xwmc\"",
-      "sha256": "b91ccb1f41f2e092dc98802baf45085b11a12b9ad1d8a901adc4bedd7bf00e2a",
-      "size": 31572
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/-1_0.xwmc\"",
-      "sha256": "ca414216181bf8a8d317fba5735977b5e27e0b6b91741de035f49a0a3fd449b6",
-      "size": 140879
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/0_-1.xwmc.outdated\"",
-      "sha256": "f39aac1d4ac79783580cc3ec44b132e0f1a820b668dba5f40f7f560040d72067",
-      "size": 227685
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/0_-2.xwmc\"",
-      "sha256": "9c7cc8a34a7958de90f713ae8ae95b63a5eb2ea87abfa393eff8cffb83fd027d",
-      "size": 410676
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/0_-3.xwmc\"",
-      "sha256": "97c9447663dd270ad26283cc67d5f6983830d9d03530ab830e970a647e1e8e0f",
-      "size": 179964
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/0_-4.xwmc\"",
-      "sha256": "2a9ef9b9a4c1759077273ad25abdbcfe440bfcf158e42896f7efeecb1b1b2250",
-      "size": 223623
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/0_0.xwmc\"",
-      "sha256": "c65ce8fc99da42100416a28a211625e6043bba301db0f5ba21d8118e1969e80d",
-      "size": 228929
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/1_-2.xwmc\"",
-      "sha256": "2156cebee3f3914da5c3876a1af0f3667c16e672be47c217350db64f1c5ce462",
-      "size": 5067
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/1_-3.xwmc\"",
-      "sha256": "8de51cb1a2a65c7f98b1decb43c08f221734d8c6e3267f4faed0520c2a2bd853",
-      "size": 79142
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/cache_1/1_-4.xwmc\"",
-      "sha256": "99faedb4bd1b4ac654778cbdfc4ceb704e4135a595dd5948e8ba6d3a2cb7ecf5",
-      "size": 57681
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/-2147483648/cache_1/0_-2.xwmc.outdated\"",
-      "sha256": "056de5ebadc64c8a147bdaf1cdd392d40827305d3d9f6a8276d28dc5012add81",
-      "size": 345027
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/-22/cache_1/-1_-2.xwmc\"",
-      "sha256": "6ac8ac883b6409d748214b8060c72e6755c12c2d51bbab837a24c57b7c6a2ae0",
-      "size": 1597
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/-22/cache_1/0_-2.xwmc.outdated\"",
-      "sha256": "1f3ebef6a4eca20b764ca2330bd29badf0405c9a619026655cc2eecc810a352e",
-      "size": 8825
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/-23/cache_1/0_-2.xwmc.outdated\"",
-      "sha256": "6078e7bb6c5aca59306bc709674615e674d00f5d15e58193aa78dfb8f32ccc6a",
-      "size": 8752
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/-24/cache_1/0_-2.xwmc.outdated\"",
-      "sha256": "b26a16b30d9bac416ae651a6d320acbcadf88871efae5a9cf7a467acf8c8d0a2",
-      "size": 8691
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/-27/cache_1/0_-1.xwmc.outdated\"",
-      "sha256": "f8c1c4b37472ad112c464636fb2807d1a47bb3f33becb4f225ec8eaa8cf3bd9c",
-      "size": 4070
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/-32/cache_1/0_-1.xwmc.outdated\"",
-      "sha256": "d0ef8694778de6391a07a3ee89075e46e542267bd512ede0d3008e5bf20b8243",
-      "size": 4053
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/5/cache_1/0_-1.xwmc.outdated\"",
-      "sha256": "40c38b4a0db1803be6de73ab7a02bfd9aa412a4c1da6c40f6a53fb4ef5c82044",
-      "size": 112654
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/6/cache_1/-1_0.xwmc\"",
-      "sha256": "444af598b2a3497d7f5fd1301ffe3f8dfc29ed66e8fd1c6e1da0755e26011282",
-      "size": 51573
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/6/cache_1/0_-1.xwmc.outdated\"",
-      "sha256": "e93dc457ecc326bafd4ef258789c16be2b5daf5eb83645bced06b1d409be9a4b",
-      "size": 37494
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/6/cache_1/0_0.xwmc\"",
-      "sha256": "8c0b1739384faeee63051f02f5717aa8a052c2934a1d46e37e025ec0e684cbf1",
-      "size": 78816
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/7/cache_1/-1_-1.xwmc\"",
-      "sha256": "8ff88953170eaf001ed5da4c01cf7aa749c362b409eed0d74261dcea752d3c30",
-      "size": 31041
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/7/cache_1/-1_0.xwmc\"",
-      "sha256": "98675987969bb7e39de0b6b28e6a7c7592472116672a3311561b29bd0e22713d",
-      "size": 40315
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/7/cache_1/0_-1.xwmc.outdated\"",
-      "sha256": "742dbe7ccacadd0131f434b258d2a8e7322ff05337d13fc8477de8d9a7f3160e",
-      "size": 71086
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/caves/7/cache_1/0_0.xwmc\"",
-      "sha256": "a9836a9fe760eafed85ab870db8b468e8bfd773229757c69a24e3d82211f85c4",
-      "size": 111441
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/null/dimension_config.txt\"",
-      "sha256": "2f7328f9bbce35881a00d81f76350ebef0ab4ff13acb7557427ea0ffd8352d1b",
-      "size": 51
-    },
-    {
-      "path": "/xaero/world-map//320/214/302/256/321/236/320/273/302/251 /302/254/320/201/320/260/server_config.txt\"",
-      "sha256": "9b7573da8002c3afb71c0dd6c854f7951234e97773ba9622360d78df5360a6f1",
-      "size": 241
-    },
     {
       "path": "config/CoroUtil/General.toml",
       "sha256": "6003299fd97cb6b383ca3df88a2a676c565585799b1e14bb2987617ee189c7c2",
@@ -2182,6 +1982,21 @@
     },
     {
       "path": "config/litematica/litematica_sosal_dim_minecraft_overworld.json",
+      "sha256": "adcadb841e38244e0121845e5c11366cb7fca48d1e6518db75eb8369eb9cc582",
+      "size": 758
+    },
+    {
+      "path": "config/litematica/litematica_Ќ®ўл© ¬Ёа.json",
+      "sha256": "12174fd2e7b7105aa4aa98a486df7baa470fd770ff30a731cf314c4fd571701a",
+      "size": 95
+    },
+    {
+      "path": "config/litematica/litematica_Ќ®ўл© ¬Ёа_dim_minecraft_overworld.json",
+      "sha256": "adcadb841e38244e0121845e5c11366cb7fca48d1e6518db75eb8369eb9cc582",
+      "size": 758
+    },
+    {
+      "path": "config/litematica/litematica_Ќ®ўл© ¬Ёа_dim_minecraft_the_end.json",
       "sha256": "adcadb841e38244e0121845e5c11366cb7fca48d1e6518db75eb8369eb9cc582",
       "size": 758
     },
@@ -13906,6 +13721,16 @@
       "size": 153
     },
     {
+      "path": "shaderpacks/„«п_б« Ўле_ЏЉ.zip",
+      "sha256": "88fc129a668c841d6199f89e253b26842547ccb5b1eba6f8ac1f26df22a1cad3",
+      "size": 131
+    },
+    {
+      "path": "shaderpacks/„«п_б« Ўле_ЏЉ.zip.txt",
+      "sha256": "70765e897ebf93cc3939232f48bb40927d62770d20a049c8e08a42a250c95c13",
+      "size": 98
+    },
+    {
       "path": "tacz/.export-state.json",
       "sha256": "7f5c6c6e6ded265694e0b9616f2bf0cde9041407058fd9b71226c601ed954390",
       "size": 155
@@ -13924,6 +13749,21 @@
       "path": "xaero/minimap/Multiplayer_fe80..f310.5ed0.93df.f1be/dim%0/mw$default_1.txt",
       "sha256": "bb1eb2d0f558bdcd6d3749e862d8685869daddb01d805b33237272dc9136e91d",
       "size": 190
+    },
+    {
+      "path": "xaero/minimap/Ќ®ўл© ¬Ёа (1)/config.txt",
+      "sha256": "9775909bc39ad602dc8d28b4842a16e017d40c2f618a4133de244c3a00e4f322",
+      "size": 329
+    },
+    {
+      "path": "xaero/minimap/Ќ®ўл© ¬Ёа/config.txt",
+      "sha256": "9775909bc39ad602dc8d28b4842a16e017d40c2f618a4133de244c3a00e4f322",
+      "size": 329
+    },
+    {
+      "path": "xaero/minimap/Ќ®ўл© ¬Ёа/dim%0/waypoints.txt",
+      "sha256": "663972001ceb7568c1432d87778a2f23c4dacf455917563631ab2671035b1b8e",
+      "size": 106
     },
     {
       "path": "xaero/world-map/Multiplayer_fe80..f310.5ed0.93df.f1be/null/dimension_config.txt",
@@ -13959,6 +13799,166 @@
       "path": "xaero/world-map/Multiplayer_fe80..f310.5ed0.93df.f1be/server_config.txt",
       "sha256": "ea1542cc8905e3e0d3b3003bacdc8fe6d2feb1c394cd4647f8a75d7d3725ea12",
       "size": 284
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа (1)/null/.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа (1)/null/dimension_config.txt",
+      "sha256": "772411a1df628d8a9eeecc45e134e1db8c4e3ccb801e69ccfe4e5e0f73b37b49",
+      "size": 51
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа (1)/server_config.txt",
+      "sha256": "9b7573da8002c3afb71c0dd6c854f7951234e97773ba9622360d78df5360a6f1",
+      "size": 241
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/-1_-1.xwmc",
+      "sha256": "d7929abd22ddad669af02c38560de0aac8aadf2847e8cb462f5df92fbe3895bf",
+      "size": 82495
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/-1_-2.xwmc",
+      "sha256": "b91ccb1f41f2e092dc98802baf45085b11a12b9ad1d8a901adc4bedd7bf00e2a",
+      "size": 31572
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/-1_0.xwmc",
+      "sha256": "ca414216181bf8a8d317fba5735977b5e27e0b6b91741de035f49a0a3fd449b6",
+      "size": 140879
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/0_-1.xwmc.outdated",
+      "sha256": "f39aac1d4ac79783580cc3ec44b132e0f1a820b668dba5f40f7f560040d72067",
+      "size": 227685
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/0_-2.xwmc",
+      "sha256": "9c7cc8a34a7958de90f713ae8ae95b63a5eb2ea87abfa393eff8cffb83fd027d",
+      "size": 410676
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/0_-3.xwmc",
+      "sha256": "97c9447663dd270ad26283cc67d5f6983830d9d03530ab830e970a647e1e8e0f",
+      "size": 179964
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/0_-4.xwmc",
+      "sha256": "2a9ef9b9a4c1759077273ad25abdbcfe440bfcf158e42896f7efeecb1b1b2250",
+      "size": 223623
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/0_0.xwmc",
+      "sha256": "c65ce8fc99da42100416a28a211625e6043bba301db0f5ba21d8118e1969e80d",
+      "size": 228929
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/1_-2.xwmc",
+      "sha256": "2156cebee3f3914da5c3876a1af0f3667c16e672be47c217350db64f1c5ce462",
+      "size": 5067
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/1_-3.xwmc",
+      "sha256": "8de51cb1a2a65c7f98b1decb43c08f221734d8c6e3267f4faed0520c2a2bd853",
+      "size": 79142
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/cache_1/1_-4.xwmc",
+      "sha256": "99faedb4bd1b4ac654778cbdfc4ceb704e4135a595dd5948e8ba6d3a2cb7ecf5",
+      "size": 57681
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/-2147483648/cache_1/0_-2.xwmc.outdated",
+      "sha256": "056de5ebadc64c8a147bdaf1cdd392d40827305d3d9f6a8276d28dc5012add81",
+      "size": 345027
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/-22/cache_1/-1_-2.xwmc",
+      "sha256": "6ac8ac883b6409d748214b8060c72e6755c12c2d51bbab837a24c57b7c6a2ae0",
+      "size": 1597
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/-22/cache_1/0_-2.xwmc.outdated",
+      "sha256": "1f3ebef6a4eca20b764ca2330bd29badf0405c9a619026655cc2eecc810a352e",
+      "size": 8825
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/-23/cache_1/0_-2.xwmc.outdated",
+      "sha256": "6078e7bb6c5aca59306bc709674615e674d00f5d15e58193aa78dfb8f32ccc6a",
+      "size": 8752
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/-24/cache_1/0_-2.xwmc.outdated",
+      "sha256": "b26a16b30d9bac416ae651a6d320acbcadf88871efae5a9cf7a467acf8c8d0a2",
+      "size": 8691
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/-27/cache_1/0_-1.xwmc.outdated",
+      "sha256": "f8c1c4b37472ad112c464636fb2807d1a47bb3f33becb4f225ec8eaa8cf3bd9c",
+      "size": 4070
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/-32/cache_1/0_-1.xwmc.outdated",
+      "sha256": "d0ef8694778de6391a07a3ee89075e46e542267bd512ede0d3008e5bf20b8243",
+      "size": 4053
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/5/cache_1/0_-1.xwmc.outdated",
+      "sha256": "40c38b4a0db1803be6de73ab7a02bfd9aa412a4c1da6c40f6a53fb4ef5c82044",
+      "size": 112654
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/6/cache_1/-1_0.xwmc",
+      "sha256": "444af598b2a3497d7f5fd1301ffe3f8dfc29ed66e8fd1c6e1da0755e26011282",
+      "size": 51573
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/6/cache_1/0_-1.xwmc.outdated",
+      "sha256": "e93dc457ecc326bafd4ef258789c16be2b5daf5eb83645bced06b1d409be9a4b",
+      "size": 37494
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/6/cache_1/0_0.xwmc",
+      "sha256": "8c0b1739384faeee63051f02f5717aa8a052c2934a1d46e37e025ec0e684cbf1",
+      "size": 78816
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/7/cache_1/-1_-1.xwmc",
+      "sha256": "8ff88953170eaf001ed5da4c01cf7aa749c362b409eed0d74261dcea752d3c30",
+      "size": 31041
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/7/cache_1/-1_0.xwmc",
+      "sha256": "98675987969bb7e39de0b6b28e6a7c7592472116672a3311561b29bd0e22713d",
+      "size": 40315
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/7/cache_1/0_-1.xwmc.outdated",
+      "sha256": "742dbe7ccacadd0131f434b258d2a8e7322ff05337d13fc8477de8d9a7f3160e",
+      "size": 71086
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/caves/7/cache_1/0_0.xwmc",
+      "sha256": "a9836a9fe760eafed85ab870db8b468e8bfd773229757c69a24e3d82211f85c4",
+      "size": 111441
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/null/dimension_config.txt",
+      "sha256": "2f7328f9bbce35881a00d81f76350ebef0ab4ff13acb7557427ea0ffd8352d1b",
+      "size": 51
+    },
+    {
+      "path": "xaero/world-map/Ќ®ўл© ¬Ёа/server_config.txt",
+      "sha256": "9b7573da8002c3afb71c0dd6c854f7951234e97773ba9622360d78df5360a6f1",
+      "size": 241
     }
   ]
 }

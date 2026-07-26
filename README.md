@@ -12,4 +12,4 @@ packs/{slug}/config/...
 
 ## Packs
 
-- `neoforge-1.21.1` — NeoForge 1.21.1 (from Modrinth profile export)
+- `all-of-aeronautics` — All of Aeronautics (NeoForge 1.21.1)

@@ -1,0 +1,214 @@
+{
+  "favorites": [
+    {
+      "stack": "item:create:cogwheel"
+    },
+    {
+      "stack": "item:create:shaft"
+    },
+    {
+      "stack": "item:create:large_cogwheel"
+    },
+    {
+      "stack": "item:create:clutch"
+    },
+    {
+      "stack": "item:create:gearshift"
+    },
+    {
+      "stack": "item:create:gearbox"
+    },
+    {
+      "stack": "item:create:depot"
+    },
+    {
+      "stack": "item:create:andesite_casing"
+    },
+    {
+      "stack": "item:create:brass_casing"
+    },
+    {
+      "stack": "item:create:chute"
+    },
+    {
+      "stack": "item:create:smart_chute"
+    },
+    {
+      "stack": "item:create:fluid_pipe"
+    },
+    {
+      "stack": "item:create:mechanical_pump"
+    },
+    {
+      "stack": "item:create:fluid_tank"
+    },
+    {
+      "stack": "item:create:goggles"
+    },
+    {
+      "stack": "item:create:super_glue"
+    },
+    {
+      "stack": "item:create:wrench"
+    },
+    {
+      "stack": "item:create:andesite_funnel"
+    },
+    {
+      "stack": "item:create:brass_funnel"
+    },
+    {
+      "stack": "item:simulated:honey_glue"
+    },
+    {
+      "stack": "item:simulated:physics_assembler"
+    },
+    {
+      "stack": "item:create:speedometer"
+    },
+    {
+      "stack": "item:create:stressometer"
+    },
+    {
+      "stack": "item:create:redstone_link"
+    },
+    {
+      "stack": "item:simulated:iron_handle"
+    },
+    {
+      "stack": "item:create:white_sail"
+    },
+    {
+      "stack": "item:create:belt_connector"
+    },
+    {
+      "stack": "item:simulated:analog_transmission"
+    },
+    {
+      "stack": "item:create:encased_chain_drive"
+    },
+    {
+      "stack": "item:simulated:directional_gearshift"
+    },
+    {
+      "stack": "item:create:rotation_speed_controller"
+    },
+    {
+      "stack": "item:create:linked_controller"
+    },
+    {
+      "stack": "item:minecraft:chest"
+    }
+  ],
+  "lookup_history": [
+    "item:quark:oak_vertical_slab",
+    "item:alloyed:forge",
+    "item:minecraft:filled_map",
+    "item:map_atlases:atlas",
+    "item:minecraft:chest",
+    "item:minecraft:grindstone",
+    "item:minecraft:stonecutter",
+    "item:minecraft:stone_slab",
+    "item:create:sand_paper",
+    {
+      "type": "item",
+      "id": "minecraft:spider_eye",
+      "amount": 2
+    },
+    "item:minersdelight:gossypium",
+    "item:aeronautics:smart_propeller",
+    "item:minecraft:orange_terracotta",
+    "item:simulated:gyroscopic_mechanism",
+    "item:minecraft:oak_fence",
+    "item:minecraft:spruce_planks",
+    "item:minecraft:spruce_fence_gate",
+    "item:create:cogwheel",
+    "item:simulated:iron_handle",
+    "item:simulated:red_portable_engine",
+    "item:minecraft:mace",
+    "item:minecraft:crossbow",
+    "item:create_pattern_schematics:empty_pattern_schematic",
+    "item:aeronautics:propeller_bearing",
+    "item:simulated:green_portable_engine",
+    "item:aeronautics:levitite",
+    "item:aeronautics:white_envelope",
+    "item:aeronautics:adjustable_burner",
+    "item:aeronautics:steam_vent",
+    "item:aeronautics:gyroscopic_propeller_bearing",
+    "item:aeronautics:andesite_propeller",
+    "item:aeronautics:wooden_propeller",
+    "item:aeronautics:aviators_goggles",
+    "item:aeronautics:pearlescent_levitite",
+    "item:aeronautics:music_disc_cloud_skipper",
+    "item:aeronautics:end_stone_powder",
+    "item:aeronautics:levitite_blend_bucket",
+    {
+      "type": "fluid",
+      "id": "aeronautics:levitite_blend",
+      "amount": 0
+    },
+    "item:simulated:gray_portable_engine",
+    "item:minecraft:torch",
+    "item:minecraft:jungle_fence_gate",
+    "item:create:analog_lever",
+    "item:create:speedometer",
+    "item:simulated:engine_assembly",
+    "item:simulated:light_gray_portable_engine",
+    "item:minecraft:slime_ball",
+    "item:create:creative_motor",
+    "item:aeronautics:orange_envelope",
+    "item:minecraft:elytra",
+    "item:minecraft:acacia_wood",
+    "item:simulated:plunger_launcher",
+    "item:simulated:physics_assembler",
+    {
+      "type": "item",
+      "id": "simulated:contraption_diagram",
+      "amount": 2
+    },
+    "item:simulated:torsion_spring",
+    "item:simulated:rope_connector"
+  ],
+  "craft_history": [
+    "minecraft:bricks",
+    "minecraft:iron_sword",
+    "minecraft:iron_pickaxe",
+    "minecraft:shield",
+    "minecraft:crafting_table",
+    "minecraft:emerald",
+    "minecraft:birch_planks",
+    "minecraft:mushroom_stew",
+    "minecraft:bowl",
+    "minecraft:iron_hoe",
+    "minecraft:iron_shovel",
+    "minecraft:stick",
+    "minecraft:iron_helmet",
+    "minecraft:iron_chestplate",
+    "quark:building/crafting/chests/mixed_chest",
+    "ecologics:walnut_planks",
+    "minecraft:diamond_sword",
+    "minecraft:diamond_pickaxe",
+    "minecraft:diamond_axe",
+    "minecraft:torch",
+    "minecraft:oak_door",
+    "minecraft:bucket",
+    "minecraft:furnace",
+    "minecraft:oak_boat",
+    "quark:tweaks/crafting/utility/better_stone_tools/axe",
+    "quark:tweaks/crafting/utility/better_stone_tools/pickaxe",
+    "minecraft:wooden_pickaxe",
+    "minecraft:oak_planks",
+    "minecraft:wooden_axe",
+    "minecraft:grindstone",
+    "minecraft:stone_slab",
+    "minecraft:iron_leggings",
+    "quark:building/crafting/furnaces/deepslate_furnace"
+  ],
+  "recipe_defaults": {
+    "added": [],
+    "tags": {},
+    "resolutions": {},
+    "disabled": []
+  },
+  "hidden_stacks": []
+}

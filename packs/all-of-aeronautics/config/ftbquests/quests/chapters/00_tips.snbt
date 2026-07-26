@@ -19,7 +19,7 @@
 			y: -5.5d
 		}
 		{
-			click: "https://t.me/kennysborki"
+			click: "https://t.me/starlitmoontg"
 			height: 1.0d
 			image: "test_images:textures/telegram.png"
 			rotation: 0.0d
@@ -28,7 +28,7 @@
 			y: -1.5d
 		}
 		{
-			click: "https://www.youtube.com/@KennnyMC"
+			click: "https://www.youtube.com/@StarlitMoonmc"
 			height: 1.0d
 			image: "test_images:textures/youtube_tapped.png"
 			rotation: 0.0d
